@@ -1,0 +1,26 @@
+img {
+  width: 200px;
+}
+.red {
+  color: red;
+}
+.green {
+  color: green;
+}
+.gold {
+  color: gold;
+}
+.purple {
+  color: purple;
+}
+.teal {
+  color: teal;
+}
+.text-size {
+  font-size: 1em;
+  font-weight: normal;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
